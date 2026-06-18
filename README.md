@@ -23,7 +23,7 @@ The system works on a double-layer redundancy prevention architecture:
 1. **Install Dependencies:**
    ```bash
    python -m pip install flask
-   Launch Server:
+   
 2. **Launch Server:**
    ```bash
    python app.py
