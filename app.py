@@ -312,4 +312,8 @@ def delete_record(id):
 
 if __name__ == '__main__':
     init_db()
-    app.run(debug=True)
+    import os
+    # Render hamesha PORT environment variable provide karta hai
+    # Agar na mile (jaise local pc par) to default 5000 use hoga
+    cloud_port = int(os.environ.get("PORT", 5000))
+    app.run(host='0.0.0.0', port=cloud_port, debug=False)
